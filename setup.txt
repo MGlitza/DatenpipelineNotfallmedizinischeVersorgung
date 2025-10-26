@@ -1,0 +1,29 @@
+# Hinweise zum Setup für die Notfall-Pipeline (Windows PowerShell)
+
+# 1 Virtuelle Umgebung erstellen
+# python -m venv venv
+
+# 2 Aktivieren der virtuellen Umgebung
+# \venv\Scripts\Activate.ps1
+
+# 3 Pip updaten
+# pip install --upgrade pip
+
+# 4 Requirements installieren
+# pip install -r requirements.txt
+
+# 5 Spacy Modell installieren
+# python -m spacy download de_core_news_sm
+
+# 6 NLTK Stopwords herunterladen
+# python -c "import nltk; nltk.download('stopwords')"
+
+# 7 Hinweis zur .env Datei
+# Eine .env Datei im Projektverzeichnis erstellen mit eigenem Google API Key:
+# GOOGLE_API_KEY=dein_api_key_hier"
+
+# 8 Pipeline starten
+#  Activate venv und dann 'python prefect_scheduling.py'"
+
+# 9 Visualisierung 
+# python visualize_results.py

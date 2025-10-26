@@ -1,0 +1,19 @@
+.env
+# Virtuelle Umgebung
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+
+# Daten / Output
+notfall_reviews_raw.json
+notfall_reviews_transformed.json
+last_run.json
+
+# IDEs
+.vscode/
+.idea/
